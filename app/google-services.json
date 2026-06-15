@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "631308531762",
+    "project_id": "lojadetenis",
+    "storage_bucket": "lojadetenis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631308531762:android:035edf7bd117847620642b",
+        "android_client_info": {
+          "package_name": "com.shwilliann.lojadetenis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPU_5crb2QOcmKJt5iZrSrzz3GSBUQ0JM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
